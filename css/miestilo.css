@@ -1,8 +1,41 @@
+body{
+    margin: 0;    
+}
 .menu{
     background-color: #B73736;
+    padding: 1%;
     color: #FBFFFF;
+    text-align: right;
 }
 
 .header{
     background-color: rgb(97, 96, 96);
+    color: khaki;
+    padding: 3%;
+}
+
+.header-tittle{
+    font-size: 50px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.header-sub{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: -20px;
+
+}
+
+.a-menu{
+    color: darkred;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+}
+.a-menu:hover{
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+    text-shadow: pink;
+    transition: 2%;
 }
